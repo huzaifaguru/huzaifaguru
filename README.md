@@ -36,8 +36,9 @@ $ cat about.txt
 Hi, I'm **Huzaifa**, a final-year BS Computer Science (AI specialization) student at **NED University**, Karachi.
 I like ML work that holds up when you check it: proper baselines, leak-free splits, and results I'd still defend after a second look.
 
-- Recently: **Machine Learning Intern @ FlyRank**, ranking pages by under-capture risk over a 79M-row dataset with DuckDB
-- Built: **[Supreme Court judgment analytics](https://github.com/huzaifaguru/pk-judgment-analytics)** and **[formal verification of a neural network](https://github.com/huzaifaguru/nn-verification-airquality)**
+- Recently: **AI/ML Intern @ XICTEK Systems** and **Machine Learning Intern @ FlyRank**
+- Now: **StepGuard**, my final-year project, which finds the first wrong step in an AI agent's answer
+- Built: **[IronShield](https://github.com/huzaifaguru/ironshield)** (team lead, IBM Z Datathon 2026) and **[Supreme Court judgment analytics](https://github.com/huzaifaguru/pk-judgment-analytics)**
 - Looking for: **ML / AI internships and entry-level roles**
 - Portfolio: **[huzaifaguru.github.io](https://huzaifaguru.github.io)**
 
@@ -47,7 +48,7 @@ I like ML work that holds up when you check it: proper baselines, leak-free spli
 
 ## `~/` toolbox
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,cpp,c,php,js,ts,html,css,bootstrap,dotnet,flask,wordpress,git,github,githubactions,vscode&perline=9" alt="tech stack">
+<img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,fastapi,flask,cpp,c,js,ts,html,css,git,github,githubactions,linux,vscode&perline=9" alt="tech stack">
 
 </div>
 
@@ -137,20 +138,20 @@ I like ML work that holds up when you check it: proper baselines, leak-free spli
 <table>
 <tr>
 <td width="50%">
+  <a href="https://github.com/huzaifaguru/ironshield">
+    <picture>
+      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-ironshield-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-ironshield-light.svg">
+      <img src="assets/card-ironshield-dark.svg" width="420" alt="ironshield">
+    </picture>
+  </a>
+</td>
+<td width="50%">
   <a href="https://github.com/huzaifaguru/pk-judgment-analytics">
     <picture>
       <source media="(prefers-color-scheme: dark)"  srcset="assets/card-pk-judgment-analytics-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/card-pk-judgment-analytics-light.svg">
       <img src="assets/card-pk-judgment-analytics-dark.svg" width="420" alt="pk-judgment-analytics">
-    </picture>
-  </a>
-</td>
-<td width="50%">
-  <a href="https://github.com/huzaifaguru/nn-verification-airquality">
-    <picture>
-      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-nn-verification-airquality-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/card-nn-verification-airquality-light.svg">
-      <img src="assets/card-nn-verification-airquality-dark.svg" width="420" alt="nn-verification-airquality">
     </picture>
   </a>
 </td>
@@ -166,11 +167,11 @@ I like ML work that holds up when you check it: proper baselines, leak-free spli
   </a>
 </td>
 <td width="50%">
-  <a href="https://github.com/huzaifaguru/AI-chatbot">
+  <a href="https://github.com/huzaifaguru/fairload">
     <picture>
-      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-AI-chatbot-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/card-AI-chatbot-light.svg">
-      <img src="assets/card-AI-chatbot-dark.svg" width="420" alt="AI-chatbot">
+      <source media="(prefers-color-scheme: dark)"  srcset="assets/card-fairload-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-fairload-light.svg">
+      <img src="assets/card-fairload-dark.svg" width="420" alt="fairload">
     </picture>
   </a>
 </td>
@@ -181,11 +182,14 @@ I like ML work that holds up when you check it: proper baselines, leak-free spli
 
 | project | live | stack |
 |---|---|---|
+| **[ironshield](https://github.com/huzaifaguru/ironshield)** | [video](https://youtu.be/wgZrbunfb3k) | `Python` `IBM Z / LinuxONE` `explainable ML` |
 | **[pk-judgment-analytics](https://github.com/huzaifaguru/pk-judgment-analytics)** | [demo](https://huzaifaguru.github.io/pk-judgment-analytics/) | `Python` `Pandas` `Scikit-learn` `pdfplumber` |
+| **[flyrank-ml-internship](https://github.com/huzaifaguru/flyrank-ml-internship)** | [paper](https://huzaifaguru.github.io/flyrank-ml-internship/) | `DuckDB` `Scikit-learn` `GroupKFold` |
+| **[fairload](https://github.com/huzaifaguru/fairload)** | [demo](https://huzaifaguru.github.io/fairload/) | `JavaScript` `optimisation` |
 | **[nn-verification-airquality](https://github.com/huzaifaguru/nn-verification-airquality)** | [demo](https://huzaifaguru.github.io/nn-verification-airquality/) | `PyTorch` `PuLP/CBC` `MILP` |
-| **[flyrank-ml-internship](https://github.com/huzaifaguru/flyrank-ml-internship)** | [demo](https://huzaifaguru.github.io/flyrank-ml-internship/) | `DuckDB` `Scikit-learn` `GroupKFold` |
-| **[feed-ranking-simulator](https://github.com/huzaifaguru/feed-ranking-simulator)** | [demo](https://huzaifaguru.github.io/feed-ranking-simulator/) | `Python` `heapq` `Matplotlib` |
-| **[AI-chatbot](https://github.com/huzaifaguru/AI-chatbot)** | n/a | `Flask` `Gemini` |
+| **Inside the Meter** (team, private repo) | [demo](https://inside-the-meter.vercel.app) | `PyTorch` `CNN-GRU` `NILM` |
+
+More, including StepGuard, face recognition and Smart Parking: **[huzaifaguru.github.io](https://huzaifaguru.github.io)**
 
 </sub>
 
